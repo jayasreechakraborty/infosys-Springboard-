@@ -1,0 +1,1 @@
+Developed an interactive Hotel Revenue Analysis Dashboard using Microsoft Excel and Power BI as part of the Infosys Internship. The dashboard provides insights into booking trends, revenue performance, customer behavior, and key hotel business metrics through interactive visualizations.
